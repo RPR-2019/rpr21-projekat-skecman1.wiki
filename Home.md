@@ -5,6 +5,6 @@
 3. Koje podatke o naucnom radu zelite unijeti u bazu?
 4. Koje podatke o radu ocekujete dobavljati iz baze?
 5. Postoje li neke funkcionalnosti koje zelite da ispunjava baza (npr. sortiranje - po kom poretku, ispis u odredjenom formatu, trazenje po kljucnoj rijeci...)?
-6. Koji format/izgled ispisa podataka iz baze preferirate?
+6. Koji format/izgled ispisa podataka iz baze preferirate ( npr. razmaci, velika/mala slova, redni brojevi, sortiran ispis - po kojoj osnovi...)?
 7. Koja su ovlastenja osobe sa pristupom bazi podataka, sta ona smije a sta ne smije da radi na bazi?
-8. Postoje li neke bitne razlike u osobinama nekih naucnih radova po kojima biste ih posebno grupisali?
+8. Postoje li neke bitne razlike u osobinama nekih naucnih radova po kojima biste ih posebno grupisali (npr. grupisanje po autoru, po godini izdavanja, naucnoj oblasti...)?
