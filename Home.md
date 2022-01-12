@@ -43,3 +43,5 @@ Odgovori:
 18. Moguće je ostavljati komentare na rad ali samo ako je korisnik prijavljen, recenzije mogu ostaviti samo naucnici. Komentari i recenzije se prikazuju odvojeno.
 19. Dovoljan je search na vec navedeni nacin.
 20. Help stranicu osmislite sami, uglavnom treba da pomogne korisniku i da objasni kako da koristi aplikaciju.
+
+Aplikacija treba podrzavati engleski i bosanski jezik. Naucni radovi se ne prevode.
